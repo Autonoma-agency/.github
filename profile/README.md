@@ -2,8 +2,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="public/logo/autonoma-logo-completa-branco.svg">
-    <img src="public/logo/autonoma-logo-completa-azul.svg" width="240" alt="Logo da Autonoma">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Autonoma-agency/.github/main/public/logo/autonoma-logo-completa-branco.svg">
+    <img src="https://raw.githubusercontent.com/Autonoma-agency/.github/main/public/logo/autonoma-logo-completa-azul.svg" width="240" alt="Logo da Autonoma">
   </picture>
 </p>
 
@@ -49,7 +49,7 @@ Somos a **Autonoma**, uma empresa pequena de tecnologia que cria soluções com 
 Trabalhamos em fases, para você saber sempre em que ponto o projeto está.
 
 <p align="center">
-  <img src="public/readme/como-um-projeto-anda.gif" width="820" alt="Animação do fluxo de um projeto: Contato, Diagnóstico e Proposta, seguidos da decisão Aprovada?. Pedidos de ajuste voltam à Proposta e, se não for aprovada, o projeto é encerrado. Aprovada, passa por Protótipo e Construção até a Revisão, que volta à Construção se for reprovada. Depois vem a Homologação, em que ajustes também voltam à Construção, e por fim Publicação e treinamento e Acompanhamento.">
+  <img src="https://raw.githubusercontent.com/Autonoma-agency/.github/main/public/readme/como-um-projeto-anda.gif" width="820" alt="Animação do fluxo de um projeto: Contato, Diagnóstico e Proposta, seguidos da decisão Aprovada?. Pedidos de ajuste voltam à Proposta e, se não for aprovada, o projeto é encerrado. Aprovada, passa por Protótipo e Construção até a Revisão, que volta à Construção se for reprovada. Depois vem a Homologação, em que ajustes também voltam à Construção, e por fim Publicação e treinamento e Acompanhamento.">
 </p>
 
 > [!TIP]
